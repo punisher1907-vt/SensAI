@@ -1,0 +1,122 @@
+{
+  "domain": "DevOps Engineer",
+  "duration": "6 Months",
+  "overview": "This roadmap focuses on bridging the gap between development and operations through automation, containerization, cloud infrastructure, and CI/CD practices required for entry-level DevOps Engineer roles.",
+  "timeline": [
+    {
+      "phase": "System and Networking",
+      "weeks": "1-6",
+      "title": "Linux Administration, Scripting and Networking",
+      "why": "Most production servers run on Linux, and DevOps engineers must automate tasks and understand networking fundamentals.",
+      "real_world_example": [
+        "Writing Bash scripts to automate server updates",
+        "Configuring SSH keys for secure access",
+        "Managing IP addressing and DNS resolution"
+      ],
+      "job_tasks": [
+        "Administer Linux environments",
+        "Automate system tasks using Bash or Python",
+        "Troubleshoot basic network connectivity issues"
+      ],
+      "resources": [
+        {
+          "title": "Master DevOps in 2025 – KodeKloud",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=5Z6Pqgpi_rE"
+        }
+      ]
+    },
+    {
+      "phase": "Infrastructure as Code and Containers",
+      "weeks": "7-12",
+      "title": "Docker, Kubernetes and Terraform",
+      "why": "Modern DevOps relies on containerization and infrastructure defined through code for scalable and repeatable deployments.",
+      "real_world_example": [
+        "Containerizing a web application using Docker",
+        "Deploying services on a Kubernetes cluster",
+        "Provisioning cloud infrastructure using Terraform"
+      ],
+      "job_tasks": [
+        "Manage containerized applications",
+        "Write Infrastructure as Code configurations",
+        "Deploy services using orchestration tools"
+      ],
+      "resources": [
+        {
+          "title": "DevOps Roadmap 2025 – TechWorld with Nana",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Tt_dqMu0sLM"
+        }
+      ]
+    },
+    {
+      "phase": "CI/CD and Automation",
+      "weeks": "13-18",
+      "title": "Jenkins, GitHub Actions and Pipeline Automation",
+      "why": "Continuous integration and deployment pipelines enable rapid, reliable software delivery in modern organizations.",
+      "real_world_example": [
+        "Building automated CI pipelines for testing",
+        "Deploying applications through CD workflows",
+        "Integrating version control with automation tools"
+      ],
+      "job_tasks": [
+        "Create CI/CD pipelines in Jenkins or GitHub Actions",
+        "Automate build, test and deployment processes",
+        "Integrate monitoring within pipelines"
+      ],
+      "resources": [
+        {
+          "title": "Jenkins CI/CD Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=FX322RVNGj4"
+        }
+      ]
+    },
+    {
+      "phase": "Cloud and Monitoring",
+      "weeks": "19-22",
+      "title": "AWS Services, Logging and Monitoring",
+      "why": "DevOps engineers must deploy and monitor applications in cloud environments with proper logging and alerting.",
+      "real_world_example": [
+        "Deploying applications on AWS EC2 or Kubernetes",
+        "Monitoring systems using Prometheus and Grafana",
+        "Analyzing logs for failures and performance issues"
+      ],
+      "job_tasks": [
+        "Deploy infrastructure on cloud platforms",
+        "Configure monitoring and alerting tools",
+        "Analyze logs and system metrics"
+      ],
+      "resources": [
+        {
+          "title": "AWS for DevOps Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Ia-UEYYR44s"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "23-24",
+      "title": "Real DevOps Projects, Resume and Interview Preparation",
+      "why": "Recruiters evaluate DevOps engineers through real automation projects, deployment pipelines, and cloud experience.",
+      "real_world_example": [
+        "Building an end-to-end CI/CD deployment project",
+        "Deploying containerized apps to cloud infrastructure",
+        "Preparing DevOps scenario-based interview answers"
+      ],
+      "job_tasks": [
+        "Create real-world DevOps portfolio projects",
+        "Document deployment architectures and pipelines",
+        "Prepare for DevOps technical interviews"
+      ],
+      "resources": [
+        {
+          "title": "DevOps Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=2Hh0a5kZp9k"
+        }
+      ]
+    }
+  ]
+}

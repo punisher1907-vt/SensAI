@@ -1,0 +1,122 @@
+{
+  "domain": "SAP Developer",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from SAP fundamentals to ABAP development and real-world SAP application building required for entry-level SAP Developer roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "SAP Basics and ERP Fundamentals",
+      "why": "Understanding ERP concepts and the SAP ecosystem is mandatory before writing any SAP code.",
+      "real_world_example": [
+        "Understanding business processes like sales, finance, and procurement",
+        "Exploring SAP GUI navigation",
+        "Learning how organizations use SAP for operations"
+      ],
+      "job_tasks": [
+        "Understand ERP and SAP architecture",
+        "Navigate SAP GUI efficiently",
+        "Understand core SAP modules"
+      ],
+      "resources": [
+        {
+          "title": "SAP ERP Fundamentals for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=E0Z8TtqzvGI"
+        }
+      ]
+    },
+    {
+      "phase": "Core Development",
+      "weeks": "5-8",
+      "title": "ABAP Programming Fundamentals",
+      "why": "ABAP is the primary programming language used to customize and extend SAP applications.",
+      "real_world_example": [
+        "Writing simple ABAP reports",
+        "Working with internal tables",
+        "Creating basic data processing programs"
+      ],
+      "job_tasks": [
+        "Write ABAP programs",
+        "Use loops, conditions, and internal tables",
+        "Debug ABAP code"
+      ],
+      "resources": [
+        {
+          "title": "ABAP Programming Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=JHvmzJH4zJg"
+        }
+      ]
+    },
+    {
+      "phase": "Data and Customization",
+      "weeks": "9-12",
+      "title": "Data Dictionary, Reports and Forms",
+      "why": "Real SAP development involves database interaction, reporting, and business document generation.",
+      "real_world_example": [
+        "Creating transparent tables",
+        "Developing ALV reports",
+        "Designing SmartForms or SAP Scripts"
+      ],
+      "job_tasks": [
+        "Work with SAP Data Dictionary (SE11)",
+        "Build reports using ALV",
+        "Create and customize SAP forms"
+      ],
+      "resources": [
+        {
+          "title": "SAP ABAP Data Dictionary and ALV",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=1cR7XyP7UjA"
+        }
+      ]
+    },
+    {
+      "phase": "Advanced ABAP",
+      "weeks": "13-16",
+      "title": "Enhancements, BAPI and Interfaces",
+      "why": "Enterprise SAP systems require customization and integration without modifying standard code.",
+      "real_world_example": [
+        "Using BAPI for system integration",
+        "Implementing user exits and enhancements",
+        "Handling real-time enterprise data"
+      ],
+      "job_tasks": [
+        "Implement enhancements and BADIs",
+        "Use BAPIs and RFCs",
+        "Work on SAP system interfaces"
+      ],
+      "resources": [
+        {
+          "title": "Advanced ABAP Concepts",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=2yF0T0KJZrQ"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Projects, S/4HANA Basics and Interview Preparation",
+      "why": "Recruiters expect hands-on ABAP projects and familiarity with modern SAP S/4HANA environments.",
+      "real_world_example": [
+        "Building a mini SAP project using ABAP",
+        "Understanding S/4HANA simplifications",
+        "Preparing SAP technical interview questions"
+      ],
+      "job_tasks": [
+        "Create SAP development projects",
+        "Learn S/4HANA ABAP fundamentals",
+        "Prepare for SAP developer interviews"
+      ],
+      "resources": [
+        {
+          "title": "SAP ABAP Interview Questions",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=KxY1dZ4mA9I"
+        }
+      ]
+    }
+  ]
+}

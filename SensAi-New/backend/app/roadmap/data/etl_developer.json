@@ -1,0 +1,99 @@
+{
+  "domain": "ETL Developer",
+  "duration": "4 Months",
+  "overview": "This roadmap focuses on extracting, transforming, and loading data from multiple sources into centralized data warehouses, preparing learners for entry-level ETL or Data Integration Developer roles.",
+  "timeline": [
+    {
+      "phase": "Data Integration Foundations",
+      "weeks": "1-4",
+      "title": "SQL, Python and Data Warehousing Basics",
+      "why": "ETL development requires strong data manipulation skills and a clear understanding of warehouse architecture and schema design.",
+      "real_world_example": [
+        "Extracting sales data from multiple CSV files",
+        "Cleaning inconsistent date formats using Python",
+        "Loading structured data into a star schema"
+      ],
+      "job_tasks": [
+        "Perform data profiling and validation",
+        "Design schemas for data warehouses",
+        "Write complex SQL transformation queries"
+      ],
+      "resources": [
+        {
+          "title": "ETL Developer Roadmap – SlideScope",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=3DHuHkr8JUc"
+        }
+      ]
+    },
+    {
+      "phase": "ETL Tools and Orchestration",
+      "weeks": "5-8",
+      "title": "Informatica, SSIS or Apache Airflow",
+      "why": "Enterprises rely on specialized ETL and orchestration tools to automate scalable and reliable data pipelines.",
+      "real_world_example": [
+        "Creating an SSIS package for payroll processing",
+        "Scheduling Airflow DAGs for automated data synchronization",
+        "Monitoring and resolving pipeline failures"
+      ],
+      "job_tasks": [
+        "Develop ETL jobs using enterprise tools",
+        "Automate data workflows and scheduling",
+        "Implement validation and error-handling mechanisms"
+      ],
+      "resources": [
+        {
+          "title": "Data Engineering and ETL Roadmap 2025",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=9XQFUA6OVTA"
+        }
+      ]
+    },
+    {
+      "phase": "Data Processing and Optimization",
+      "weeks": "9-12",
+      "title": "Performance Tuning, Data Quality and Monitoring",
+      "why": "Efficient ETL systems must process large volumes of data reliably while maintaining quality and performance.",
+      "real_world_example": [
+        "Optimizing slow transformation queries",
+        "Implementing data quality validation checks",
+        "Monitoring ETL execution logs and alerts"
+      ],
+      "job_tasks": [
+        "Tune SQL queries and ETL performance",
+        "Implement data validation and cleansing rules",
+        "Monitor pipeline execution and failures"
+      ],
+      "resources": [
+        {
+          "title": "Data Pipeline Optimization Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=8hly31xKli0"
+        }
+      ]
+    },
+    {
+      "phase": "Projects and Job Preparation",
+      "weeks": "13-16",
+      "title": "Real ETL Pipelines, Documentation and Interview Preparation",
+      "why": "Recruiters evaluate ETL developers based on real pipeline projects, warehouse design understanding, and troubleshooting ability.",
+      "real_world_example": [
+        "Building an end-to-end ETL pipeline project",
+        "Designing warehouse schemas for analytics",
+        "Preparing ETL scenario-based interview answers"
+      ],
+      "job_tasks": [
+        "Create production-ready ETL portfolio projects",
+        "Document pipeline architecture and transformations",
+        "Prepare for ETL developer interviews"
+      ],
+      "resources": [
+        {
+          "title": "ETL Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=4qk4c3K2F8E"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "domain": "Data Science",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from Python and statistics fundamentals to real-world data analysis, machine learning model building, projects, and portfolio preparation required for entry-level Data Scientist or Data Analyst roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Python for Data Science and Statistics Basics",
+      "why": "Data science starts with strong Python skills and understanding statistics to interpret and analyze data correctly.",
+      "real_world_example": [
+        "Cleaning and analyzing a CSV dataset using Pandas",
+        "Understanding mean, median, variance, and standard deviation",
+        "Visualizing data trends using Matplotlib"
+      ],
+      "job_tasks": [
+        "Write Python scripts for data analysis",
+        "Use Pandas and NumPy for data handling",
+        "Understand probability and descriptive statistics"
+      ],
+      "resources": [
+        {
+          "title": "Python for Data Science Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
+        },
+        {
+          "title": "Statistics Fundamentals for Data Science",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=xxpc-HPKN28"
+        }
+      ]
+    },
+    {
+      "phase": "Data Analysis and Visualization",
+      "weeks": "5-8",
+      "title": "Exploratory Data Analysis and Visualization",
+      "why": "EDA helps identify patterns, detect anomalies, and extract insights before building machine learning models.",
+      "real_world_example": [
+        "Analyzing customer churn dataset",
+        "Creating dashboards using charts and graphs",
+        "Handling missing values and outliers"
+      ],
+      "job_tasks": [
+        "Perform exploratory data analysis using Pandas",
+        "Visualize data using Matplotlib and Seaborn",
+        "Prepare cleaned datasets for modeling"
+      ],
+      "resources": [
+        {
+          "title": "Data Analysis with Python – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=r-uOLxNrNk8"
+        },
+        {
+          "title": "Pandas Tutorial Playlist – Corey Schafer",
+          "type": "youtube",
+          "link": "https://www.youtube.com/playlist?list=PL-osiE80TeTsWmV9i9c58mdDCSskIFdDS"
+        }
+      ]
+    },
+    {
+      "phase": "Machine Learning",
+      "weeks": "9-12",
+      "title": "Machine Learning with Scikit-Learn",
+      "why": "Machine learning enables transforming data into predictions and intelligent insights, which is a core data science skill.",
+      "real_world_example": [
+        "Building a house price prediction model",
+        "Training a classification model for spam detection",
+        "Evaluating model accuracy and performance"
+      ],
+      "job_tasks": [
+        "Train regression and classification models",
+        "Use Scikit-Learn pipelines",
+        "Evaluate models using accuracy, precision, and recall"
+      ],
+      "resources": [
+        {
+          "title": "Machine Learning Full Course with Python – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=7eh4d6sabA0"
+        },
+        {
+          "title": "Scikit-Learn Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=0B5eIE_1vpU"
+        }
+      ]
+    },
+    {
+      "phase": "Advanced Data Science",
+      "weeks": "13-16",
+      "title": "Deep Learning, NLP and Real-World Workflows",
+      "why": "Companies value candidates who understand modern AI concepts such as deep learning, natural language processing, and deployment basics.",
+      "real_world_example": [
+        "Building a neural network for image classification",
+        "Performing sentiment analysis on text data",
+        "Using TensorFlow or PyTorch for deep learning"
+      ],
+      "job_tasks": [
+        "Build deep learning models",
+        "Work with NLP pipelines",
+        "Understand model deployment fundamentals"
+      ],
+      "resources": [
+        {
+          "title": "Deep Learning with TensorFlow – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=tPYj3fFJGjk"
+        },
+        {
+          "title": "Natural Language Processing Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=8S3qHHUKqYk"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Projects, Kaggle, Deployment and Interview Prep",
+      "why": "Employers hire data scientists based on real projects, Kaggle profiles, GitHub portfolios, and strong problem-solving ability.",
+      "real_world_example": [
+        "Completing Kaggle competitions and notebooks",
+        "Deploying a machine learning model as an API",
+        "Creating a complete data science portfolio"
+      ],
+      "job_tasks": [
+        "Build 3 to 5 strong data science projects",
+        "Create a GitHub portfolio with notebooks and documentation",
+        "Prepare machine learning interview questions and case studies"
+      ],
+      "resources": [
+        {
+          "title": "Kaggle Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=GJBOMWpLpTQ"
+        },
+        {
+          "title": "Data Science Interview Questions",
+          "type": "youtube",
+          "link": "https://youtu.be/tTAieUcNHdY"
+        }
+      ]
+    }
+  ]
+}

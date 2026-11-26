@@ -1,0 +1,147 @@
+{
+  "domain": "Blockchain",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from blockchain fundamentals to real-world smart contracts, decentralized application (DApp) development, and backend integration, preparing you for entry-level Blockchain/Web3 Developer roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Blockchain Fundamentals & Cryptography",
+      "why": "Understand how distributed ledgers work and why blockchain is secure before coding smart contracts or DApps.",
+      "real_world_example": [
+        "Analyzing how Bitcoin transactions work",
+        "Exploring consensus methods like Proof of Work and Proof of Stake",
+        "Understanding hash functions and cryptographic signatures"
+      ],
+      "job_tasks": [
+        "Explain blockchain architecture",
+        "Describe how blocks and transactions link",
+        "Understand decentralization and security basics"
+      ],
+      "resources": [
+        {
+          "title": "Blockchain Full Course for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Sl7JE3INcvM"
+        },
+        {
+          "title": "Introduction to Blockchain and Web3 Bootcamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=V6Yqr7prI2I"
+        }
+      ]
+    },
+    {
+      "phase": "Core Smart Contracts",
+      "weeks": "5-8",
+      "title": "Solidity & Smart Contract Development",
+      "why": "Solidity is the most widely used language for Ethereum smart contracts and is a core skill for blockchain developers.",
+      "real_world_example": [
+        "Writing and deploying an ERC20 token",
+        "Building NFT contracts (ERC721)",
+        "Implementing smart contract logic for real applications"
+      ],
+      "job_tasks": [
+        "Write Solidity smart contracts",
+        "Interact with Remix IDE and testnets",
+        "Deploy contracts to Ethereum test networks"
+      ],
+      "resources": [
+        {
+          "title": "Solidity, Blockchain, and Smart Contract Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=M576WGiDBdQ"
+        },
+        {
+          "title": "Solidity & Blockchain Full Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=vwBxc8qfei8"
+        }
+      ]
+    },
+    {
+      "phase": "Web3 & DApp Development",
+      "weeks": "9-12",
+      "title": "Decentralized Application Development with Web3 Tools",
+      "why": "Combine smart contracts with frontends and tools like Web3.js or Ethers.js to build complete decentralized applications.",
+      "real_world_example": [
+        "Building a marketplace DApp",
+        "Creating wallet connection integration",
+        "Interacting with blockchain data from a web application"
+      ],
+      "job_tasks": [
+        "Use Ethers.js or Web3.js with smart contracts",
+        "Connect frontend applications to blockchain",
+        "Deploy full-stack blockchain applications"
+      ],
+      "resources": [
+        {
+          "title": "Full Stack Web3 Development Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=gyMwXuJrbJQ"
+        },
+        {
+          "title": "Blockchain Tutorial for Beginners Playlist",
+          "type": "youtube",
+          "link": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oY6tZmnZ5S7yTDxyu4zDW-"
+        }
+      ]
+    },
+    {
+      "phase": "Advanced Blockchain",
+      "weeks": "13-16",
+      "title": "Testing, Layer-2 Scaling & Deployment",
+      "why": "Advanced developer skills include testing smart contracts, using frameworks like Hardhat, and understanding blockchain scaling solutions.",
+      "real_world_example": [
+        "Testing blockchain applications with Hardhat",
+        "Deploying contracts to real networks such as Goerli or Mumbai",
+        "Exploring layer-2 solutions like Polygon"
+      ],
+      "job_tasks": [
+        "Write automated tests for smart contracts",
+        "Configure Hardhat or Foundry environments",
+        "Deploy DApps to testnets and mainnets"
+      ],
+      "resources": [
+        {
+          "title": "Blockchain & Solidity Development Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=jcgfQEbptdo"
+        },
+        {
+          "title": "Blockchain Development APIs Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=cQx6ig3mp1U"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio & Job Preparation",
+      "weeks": "17-20",
+      "title": "Projects, Deployment & Interview Readiness",
+      "why": "Employers evaluate blockchain developers through real DApps, GitHub portfolios, and practical Web3 problem-solving ability.",
+      "real_world_example": [
+        "Deploying DApps to live blockchain networks",
+        "Documenting projects with detailed README files",
+        "Preparing Web3 interview challenges and coding problems"
+      ],
+      "job_tasks": [
+        "Deploy real-world blockchain projects",
+        "Prepare interview questions on smart contracts and data structures",
+        "Publish completed portfolios on GitHub"
+      ],
+      "resources": [
+        {
+          "title": "Blockchain Developer Roadmap",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=gdiao7L9GjE"
+        },
+        {
+          "title": "Blockchain Developer Roadmap 2025",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=hcjse5o3_TA"
+        }
+      ]
+    }
+  ]
+}

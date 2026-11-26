@@ -1,0 +1,66 @@
+/* ===== Page ===== */
+
+.domain-roadmap-page {
+  width: 100%;
+  padding: 60px 24px;
+  color: #e2e8f0;
+}
+
+/* ===== Warning Card ===== */
+
+.domain-warning {
+  max-width: 520px;
+  margin: 80px auto;
+
+  background: #23263a;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  text-align: center;
+
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+.domain-warning h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.domain-warning p {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* Button */
+
+.resume-btn {
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background: linear-gradient(90deg,#00BCD4,#8A2BE2);
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.resume-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Loading text */
+
+.domain-roadmap-loading {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 18px;
+}

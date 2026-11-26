@@ -1,0 +1,288 @@
+{
+    "Data Science": {
+        "description": "Skills commonly found in Data Science resumes.",
+        "required_skills": [
+            "python",
+            "sap",
+            "sql",
+            "nlp",
+            "tableau",
+            "pandas",
+            "numpy",
+            "matplotlib",
+            "mysql",
+            "scikit-learn",
+            "html",
+            "windows",
+            "linux",
+            "sql server",
+            "java"
+        ]
+    },
+    "Web Designing": {
+        "description": "Skills commonly found in Web Designing resumes.",
+        "required_skills": [
+            "php",
+            "html",
+            "css",
+            "sql",
+            "javascript",
+            "java",
+            "angular",
+            "windows",
+            "go",
+            "mysql",
+            "agile",
+            "c++"
+        ]
+    },
+    "Java Developer": {
+        "description": "Skills commonly found in Java Developer resumes.",
+        "required_skills": [
+            "java",
+            "mysql",
+            "javascript",
+            "windows",
+            "sql",
+            "json",
+            "oracle",
+            "testing",
+            "angular",
+            "html",
+            "c++",
+            "linux",
+            "xml",
+            "jenkins",
+            "css"
+        ]
+    },
+    "Business Analyst": {
+        "description": "Skills commonly found in Business Analyst resumes.",
+        "required_skills": [
+            "testing",
+            "automation",
+            "java",
+            "windows",
+            "html",
+            "sql",
+            "unix",
+            "linux",
+            "c++",
+            "javascript",
+            "jira",
+            "agile",
+            "scrum",
+            "networking",
+            "php"
+        ]
+    },
+    "SAP Developer": {
+        "description": "Skills commonly found in SAP Developer resumes.",
+        "required_skills": [
+            "sap",
+            "java",
+            "testing",
+            "sql",
+            "oracle",
+            "windows",
+            "go",
+            "power bi",
+            "python",
+            "automation"
+        ]
+    },
+    "Automation Testing": {
+        "description": "Skills commonly found in Automation Testing resumes.",
+        "required_skills": [
+            "testing",
+            "automation",
+            "selenium",
+            "sql",
+            "python",
+            "windows",
+            "html",
+            "agile",
+            "linux",
+            "c++",
+            "java",
+            "xml",
+            "scrum",
+            "javascript",
+            "oracle"
+        ]
+    },
+    "Python Developer": {
+        "description": "Skills commonly found in Python Developer resumes.",
+        "required_skills": [
+            "python",
+            "mysql",
+            "django",
+            "agile",
+            "java",
+            "api",
+            "rest",
+            "testing",
+            "mongodb",
+            "html",
+            "git",
+            "css",
+            "numpy",
+            "windows",
+            "scrum"
+        ]
+    },
+    "DevOps Engineer": {
+        "description": "Skills commonly found in DevOps Engineer resumes.",
+        "required_skills": [
+            "mysql",
+            "linux",
+            "automation",
+            "sql",
+            "aws",
+            "git",
+            "jenkins",
+            "testing",
+            "oracle",
+            "unix",
+            "java",
+            "html",
+            "windows",
+            "ansible",
+            "javascript"
+        ]
+    },
+    "Network Security Engineer": {
+        "description": "Skills commonly found in Network Security Engineer resumes.",
+        "required_skills": [
+            "windows",
+            "networking",
+            "linux",
+            "python",
+            "oracle",
+            "api"
+        ]
+    },
+    "PMO": {
+        "description": "Skills commonly found in PMO resumes.",
+        "required_skills": [
+            "automation",
+            "sap",
+            "go",
+            "networking"
+        ]
+    },
+    "Database": {
+        "description": "Skills commonly found in Database resumes.",
+        "required_skills": [
+            "sql",
+            "oracle",
+            "sql server",
+            "windows",
+            "mysql",
+            "linux",
+            "postgresql",
+            "azure",
+            "mongodb",
+            "automation",
+            "jira",
+            "testing",
+            "unix",
+            "go",
+            "java"
+        ]
+    },
+    "Hadoop": {
+        "description": "Skills commonly found in Hadoop resumes.",
+        "required_skills": [
+            "hadoop",
+            "spark",
+            "sql",
+            "java",
+            "testing",
+            "windows",
+            "linux",
+            "mysql",
+            "python",
+            "oracle",
+            "unix",
+            "tableau",
+            "html",
+            "aws",
+            "cassandra"
+        ]
+    },
+    "ETL Developer": {
+        "description": "Skills commonly found in ETL Developer resumes.",
+        "required_skills": [
+            "sql",
+            "testing",
+            "unix",
+            "oracle",
+            "sql server",
+            "jira",
+            "agile",
+            "windows",
+            "automation",
+            "aws",
+            "mysql",
+            "xml"
+        ]
+    },
+    "DotNet Developer": {
+        "description": "Skills commonly found in DotNet Developer resumes.",
+        "required_skills": [
+            "sql",
+            "sql server",
+            "asp.net",
+            "javascript",
+            "html",
+            "css",
+            "c#",
+            "testing",
+            "windows",
+            "api",
+            "json",
+            "c++",
+            "typescript",
+            "git",
+            "rest"
+        ]
+    },
+    "Blockchain": {
+        "description": "Skills commonly found in Blockchain resumes.",
+        "required_skills": [
+            "blockchain",
+            "mysql",
+            "java",
+            "api",
+            "html",
+            "javascript",
+            "css",
+            "networking",
+            "angular",
+            "react",
+            "mongodb",
+            "postgresql",
+            "php",
+            "c++",
+            "python"
+        ]
+    },
+    "Testing": {
+        "description": "Skills commonly found in Testing resumes.",
+        "required_skills": [
+            "testing",
+            "windows",
+            "java",
+            "automation",
+            "networking",
+            "linux",
+            "selenium",
+            "mysql",
+            "sql",
+            "sql server",
+            "html",
+            "css"
+        ]
+    }
+}

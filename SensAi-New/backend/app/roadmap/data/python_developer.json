@@ -1,0 +1,128 @@
+{
+  "domain": "Python Developer",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from Python fundamentals to building real-world backend and automation projects required for entry-level Python developer roles.",
+
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Python Basics & Programming Logic",
+      "why": "Strong programming fundamentals are required before building real applications or automation tools.",
+      "real_world_example": [
+        "Automating file organization on a computer",
+        "Processing CSV data using Python scripts",
+        "Building simple command-line utilities"
+      ],
+      "job_tasks": [
+        "Write clean Python scripts",
+        "Handle user input and file operations",
+        "Use loops, conditions, and functions in real programs"
+      ],
+      "resources": [
+        {
+          "title": "FreeCodeCamp Python Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+        },
+        {
+          "title": "Corey Schafer Python Playlist",
+          "type": "youtube",
+          "link": "https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU"
+        }
+      ]
+    },
+    {
+      "phase": "Core Development",
+      "weeks": "5-8",
+      "title": "Data Structures, OOP & Modules",
+      "why": "Real software development requires structured code design and reusable components.",
+      "real_world_example": [
+        "Designing a student management system using classes",
+        "Creating reusable utility modules",
+        "Managing application data using lists and dictionaries"
+      ],
+      "job_tasks": [
+        "Implement object-oriented programming",
+        "Structure multi-file Python projects",
+        "Debug and maintain reusable code"
+      ],
+      "resources": [
+        {
+          "title": "Python OOP Tutorial – Corey Schafer",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=ZDa-Z5JzLYM"
+        }
+      ]
+    },
+    {
+      "phase": "Backend & Database",
+      "weeks": "9-12",
+      "title": "Flask, APIs & SQL Integration",
+      "why": "Backend development connects applications with databases and real users.",
+      "real_world_example": [
+        "Building a REST API for a task manager",
+        "Connecting Python apps to MySQL database",
+        "Creating login and authentication systems"
+      ],
+      "job_tasks": [
+        "Develop REST APIs using Flask",
+        "Perform CRUD operations with SQL",
+        "Handle authentication and validation"
+      ],
+      "resources": [
+        {
+          "title": "Flask Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Z1RJmh_OqeA"
+        }
+      ]
+    },
+    {
+      "phase": "Automation & Real Projects",
+      "weeks": "13-16",
+      "title": "Python Automation, Web Scraping & APIs",
+      "why": "Python developers are frequently hired to automate repetitive business and data tasks.",
+      "real_world_example": [
+        "Web scraping product prices from e-commerce sites",
+        "Automating Excel report generation",
+        "Calling third-party APIs for live data integration"
+      ],
+      "job_tasks": [
+        "Write automation scripts",
+        "Use requests and BeautifulSoup for scraping",
+        "Schedule recurring background jobs"
+      ],
+      "resources": [
+        {
+          "title": "Automate the Boring Stuff with Python (Course)",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=1F_OgqRuSdI"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio & Job Preparation",
+      "weeks": "17-20",
+      "title": "Build Projects, Deploy & Prepare for Interviews",
+      "why": "Employers evaluate practical skills through real projects, GitHub portfolios, and coding ability.",
+      "real_world_example": [
+        "Deploying a full-stack Flask web application",
+        "Creating an automation tool for business workflow",
+        "Publishing documented projects on GitHub"
+      ],
+      "job_tasks": [
+        "Deploy projects using cloud platforms",
+        "Write professional README documentation",
+        "Prepare for Python developer coding interviews"
+      ],
+      "resources": [
+        {
+          "title": "Git & GitHub Crash Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        }
+      ]
+    }
+  ]
+}

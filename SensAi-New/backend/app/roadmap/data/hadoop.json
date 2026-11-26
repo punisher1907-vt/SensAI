@@ -1,0 +1,122 @@
+{
+  "domain": "Hadoop Developer",
+  "duration": "5 Months",
+  "overview": "This roadmap guides learners from big data fundamentals to building distributed data processing systems using Hadoop ecosystem tools required for entry-level Hadoop or Big Data Developer roles.",
+  "timeline": [
+    {
+      "phase": "Big Data Foundations",
+      "weeks": "1-4",
+      "title": "Big Data Concepts and Linux Basics",
+      "why": "Understanding distributed systems and Linux environments is essential before working with Hadoop clusters.",
+      "real_world_example": [
+        "Analyzing large log datasets",
+        "Understanding distributed storage vs traditional databases",
+        "Running commands in a Linux environment"
+      ],
+      "job_tasks": [
+        "Explain big data architecture",
+        "Work with Linux file systems and commands",
+        "Understand distributed computing basics"
+      ],
+      "resources": [
+        {
+          "title": "Big Data Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=9s-vSeWej1U"
+        }
+      ]
+    },
+    {
+      "phase": "Hadoop Core",
+      "weeks": "5-8",
+      "title": "HDFS, MapReduce and YARN",
+      "why": "Hadoop core components enable distributed storage and processing across clusters of machines.",
+      "real_world_example": [
+        "Storing files in HDFS",
+        "Running MapReduce jobs for word count",
+        "Managing cluster resources using YARN"
+      ],
+      "job_tasks": [
+        "Work with HDFS commands",
+        "Write and execute MapReduce programs",
+        "Understand YARN resource management"
+      ],
+      "resources": [
+        {
+          "title": "Hadoop Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=HfM0Q4ZzJ5k"
+        }
+      ]
+    },
+    {
+      "phase": "Hadoop Ecosystem",
+      "weeks": "9-12",
+      "title": "Hive, Pig and HBase",
+      "why": "The Hadoop ecosystem provides higher-level tools for querying, processing, and storing structured and semi-structured data.",
+      "real_world_example": [
+        "Running SQL-like queries using Hive",
+        "Processing data flows with Pig",
+        "Storing NoSQL data in HBase"
+      ],
+      "job_tasks": [
+        "Write HiveQL queries",
+        "Use Pig for ETL-style processing",
+        "Understand HBase storage concepts"
+      ],
+      "resources": [
+        {
+          "title": "Hive and Hadoop Ecosystem Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=6s6E_B6pX5E"
+        }
+      ]
+    },
+    {
+      "phase": "Data Processing Frameworks",
+      "weeks": "13-16",
+      "title": "Apache Spark and Distributed Processing",
+      "why": "Modern big data processing relies heavily on Spark for fast, in-memory distributed computation.",
+      "real_world_example": [
+        "Running Spark jobs on large datasets",
+        "Using Spark SQL for analytics",
+        "Building batch processing pipelines"
+      ],
+      "job_tasks": [
+        "Write Spark programs in Python or Scala",
+        "Process distributed datasets",
+        "Perform analytics using Spark SQL"
+      ],
+      "resources": [
+        {
+          "title": "Apache Spark Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=_C8kWso4ne4"
+        }
+      ]
+    },
+    {
+      "phase": "Projects and Job Preparation",
+      "weeks": "17-20",
+      "title": "Real Big Data Pipelines and Interview Preparation",
+      "why": "Recruiters evaluate Hadoop developers through real distributed data projects and understanding of big data workflows.",
+      "real_world_example": [
+        "Building an end-to-end big data processing pipeline",
+        "Analyzing large-scale datasets",
+        "Preparing Hadoop interview scenarios"
+      ],
+      "job_tasks": [
+        "Create Hadoop or Spark portfolio projects",
+        "Document big data architectures",
+        "Prepare for big data developer interviews"
+      ],
+      "resources": [
+        {
+          "title": "Hadoop Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=0sE6Xj0pK6E"
+        }
+      ]
+    }
+  ]
+}

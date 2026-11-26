@@ -1,0 +1,128 @@
+/* ===== Container ===== */
+.roadmap-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+
+  padding: 40px 24px;
+
+  color: #0f172a;
+  line-height: 1.7;
+}
+
+/* ===== Title ===== */
+.roadmap-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 8px;
+
+  color: #0f172a;
+}
+
+.roadmap-duration {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* ===== Overview ===== */
+.roadmap-overview {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #475569;
+}
+
+/* ===== Phase Card ===== */
+.phase-card {
+  position: relative;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  padding: 24px;
+  margin-bottom: 22px;
+
+  border: 1px solid #e2e8f0;
+
+  transition: all 0.25s ease;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* LEFT ACCENT LINE (premium touch) */
+.phase-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+
+  width: 4px;
+  height: 100%;
+
+  border-radius: 16px 0 0 16px;
+
+  background: linear-gradient(180deg, #4f46e5, #6366f1);
+}
+
+/* Hover effect */
+.phase-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow: 0 15px 40px rgba(79, 70, 229, 0.15);
+
+  border-color: #c7d2fe;
+}
+
+/* ===== Phase title ===== */
+.phase-title {
+  font-size: 20px;
+  font-weight: 600;
+
+  margin-bottom: 10px;
+
+  color: #4f46e5;
+}
+
+/* ===== Section heading ===== */
+.section-heading {
+  font-weight: 600;
+
+  margin-top: 14px;
+  margin-bottom: 4px;
+
+  color: #0f172a;
+}
+
+/* ===== Lists ===== */
+.phase-card ul {
+  margin: 8px 0 0 18px;
+  padding-left: 8px;
+}
+
+.phase-card ul li {
+  margin-bottom: 6px;
+  color: #475569;
+}
+
+/* ===== Links ===== */
+.phase-card a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.phase-card a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+
+  .roadmap-container {
+    padding: 24px 16px;
+  }
+
+  .roadmap-title {
+    font-size: 26px;
+  }
+
+}

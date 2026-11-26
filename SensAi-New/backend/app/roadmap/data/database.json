@@ -1,0 +1,122 @@
+{
+  "domain": "Database Administrator",
+  "duration": "5 Months",
+  "overview": "This roadmap transitions a beginner into managing, securing, optimizing, and maintaining enterprise-grade database systems required for entry-level Database Administrator roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "SQL Mastery and Relational Theory",
+      "why": "Databases rely on structured query language and normalization principles to ensure performance, integrity, and scalability.",
+      "real_world_example": [
+        "Writing complex joins for reporting",
+        "Designing ER diagrams for a retail store",
+        "Applying normalization to reduce redundancy"
+      ],
+      "job_tasks": [
+        "Write advanced SQL queries",
+        "Create and modify table schemas",
+        "Ensure data consistency using constraints"
+      ],
+      "resources": [
+        {
+          "title": "SQL Tutorial for Beginners – Programming with Mosh",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        }
+      ]
+    },
+    {
+      "phase": "Administration",
+      "weeks": "5-8",
+      "title": "Database Installation, Security and Backup",
+      "why": "A DBA must ensure the database remains available, secure, and recoverable under all conditions.",
+      "real_world_example": [
+        "Setting up automated nightly backups",
+        "Configuring user roles and permissions",
+        "Restoring a database after a simulated crash"
+      ],
+      "job_tasks": [
+        "Install and configure MySQL or PostgreSQL",
+        "Manage authentication and authorization",
+        "Implement backup and disaster recovery plans"
+      ],
+      "resources": [
+        {
+          "title": "Database Administrator Career Guide",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=U-MSBbCU4Fk"
+        }
+      ]
+    },
+    {
+      "phase": "Performance Optimization",
+      "weeks": "9-12",
+      "title": "Indexing, Query Optimization and Monitoring",
+      "why": "Performance tuning ensures fast query execution and efficient database resource utilization in real-world systems.",
+      "real_world_example": [
+        "Improving slow queries using indexing",
+        "Analyzing execution plans",
+        "Monitoring database performance metrics"
+      ],
+      "job_tasks": [
+        "Create and manage indexes",
+        "Optimize slow SQL queries",
+        "Monitor CPU, memory, and I/O usage"
+      ],
+      "resources": [
+        {
+          "title": "SQL Performance Tuning Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Q8Jz0s0lF8I"
+        }
+      ]
+    },
+    {
+      "phase": "High Availability and Security",
+      "weeks": "13-16",
+      "title": "Replication, Clustering and Data Protection",
+      "why": "Enterprise databases must remain secure and continuously available even during failures or cyber threats.",
+      "real_world_example": [
+        "Setting up master-slave replication",
+        "Implementing database clustering",
+        "Encrypting sensitive data"
+      ],
+      "job_tasks": [
+        "Configure database replication",
+        "Implement failover strategies",
+        "Apply encryption and security best practices"
+      ],
+      "resources": [
+        {
+          "title": "Database Replication and High Availability",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=9xYfK9Y6s5k"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Real Projects, Documentation and Interview Preparation",
+      "why": "Recruiters evaluate DBAs based on real database management experience, optimization skills, and recovery planning knowledge.",
+      "real_world_example": [
+        "Designing and deploying a production-ready database",
+        "Creating backup and recovery documentation",
+        "Preparing DBA interview scenarios"
+      ],
+      "job_tasks": [
+        "Build real-world database administration projects",
+        "Document architecture, backup, and recovery processes",
+        "Prepare for DBA technical interviews"
+      ],
+      "resources": [
+        {
+          "title": "Database Administrator Interview Questions",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=9Pzj7Aj25lw"
+        }
+      ]
+    }
+  ]
+}

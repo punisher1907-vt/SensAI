@@ -1,0 +1,153 @@
+{
+  "domain": "Cloud Computing",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from foundational cloud concepts to certification readiness, real-world deployments, cloud services, and hands-on projects required for entry-level Cloud Engineer or Cloud Practitioner roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Cloud Basics & Core Concepts",
+      "why": "Understand what cloud computing is, its service models, deployment types, and why businesses move to the cloud.",
+      "real_world_example": [
+        "Understanding IaaS, PaaS, and SaaS differences",
+        "Comparing public, private, and hybrid cloud",
+        "Exploring real cloud use cases such as Netflix on AWS"
+      ],
+      "job_tasks": [
+        "Define core cloud terminology",
+        "Explain benefits of cloud adoption",
+        "Identify major cloud service providers"
+      ],
+      "resources": [
+        {
+          "title": "AWS Cloud Practitioner Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=3hLmDS179YE"
+        },
+        {
+          "title": "Cloud Computing Tutorial for Beginners – Edureka",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PL9ooVrP1hQOFtZ5oAAeOgi_nH-txMcDMu"
+        }
+      ]
+    },
+    {
+      "phase": "Core Services & Networking",
+      "weeks": "5-8",
+      "title": "Compute, Storage, Networking & IAM",
+      "why": "Learning core cloud services like virtual servers, storage, networking, and access management is essential for all cloud roles.",
+      "real_world_example": [
+        "Launching virtual machines such as EC2",
+        "Configuring storage buckets and file systems",
+        "Managing users and permissions",
+        "Setting up cloud networking components"
+      ],
+      "job_tasks": [
+        "Launch and manage cloud compute instances",
+        "Configure cloud storage solutions",
+        "Set up IAM policies and security groups"
+      ],
+      "resources": [
+        {
+          "title": "AWS EC2 Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/8TlukLu11Yo"
+        },
+        {
+          "title": "AWS S3 Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/XGcoeEyt2UM"
+        },
+        {
+          "title": "AWS IAM Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/o0p04B7-NFY"
+        }
+      ]
+    },
+    {
+      "phase": "Databases & Serverless",
+      "weeks": "9-12",
+      "title": "Cloud Databases, Serverless & Managed Services",
+      "why": "Cloud engineers must know managed database services and serverless computing to reduce operational overhead.",
+      "real_world_example": [
+        "Using managed SQL and NoSQL databases",
+        "Deploying serverless functions",
+        "Integrating databases with applications"
+      ],
+      "job_tasks": [
+        "Deploy and query cloud databases",
+        "Write serverless functions such as AWS Lambda",
+        "Connect applications to managed services"
+      ],
+      "resources": [
+        {
+          "title": "AWS Lambda Full Course",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PL6XT0grm_TfhgfHy-MvShXdRJlu1GkUFR"
+        },
+        {
+          "title": "AWS RDS Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PL6XT0grm_TfhOzCVMMEDkKCv62sLvaEPb"
+        }
+      ]
+    },
+    {
+      "phase": "DevOps & CI/CD in Cloud",
+      "weeks": "13-16",
+      "title": "Infrastructure as Code, CI/CD & Monitoring",
+      "why": "Modern cloud roles require automation, CI/CD pipelines, infrastructure as code tools, and monitoring for scalable deployments.",
+      "real_world_example": [
+        "Automating deployments with CI/CD pipelines",
+        "Managing infrastructure using Terraform",
+        "Setting up monitoring and alerts"
+      ],
+      "job_tasks": [
+        "Write Terraform configurations",
+        "Configure CI/CD pipelines",
+        "Monitor cloud resources and logs"
+      ],
+      "resources": [
+        {
+          "title": "Terraform Full Course for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=SLauY6PpjW4"
+        },
+        {
+          "title": "CI/CD Pipeline Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/57dkyTmOCmE"
+        }
+      ]
+    },
+    {
+      "phase": "Projects & Certification Preparation",
+      "weeks": "17-20",
+      "title": "Real Projects, Best Practices & Interview Preparation",
+      "why": "Showcase your skills through cloud projects, prepare for industry interviews, and aim for professional cloud certifications.",
+      "real_world_example": [
+        "Deploying a scalable web application to AWS",
+        "Using serverless backends with cloud databases",
+        "Practicing certification exam questions"
+      ],
+      "job_tasks": [
+        "Build cloud architecture projects",
+        "Prepare for cloud certification exams",
+        "Create documentation and GitHub portfolio"
+      ],
+      "resources": [
+        {
+          "title": "AWS Solution Architect Certification Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Ia-UEYYR44s"
+        },
+        {
+          "title": "Cloud Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://youtu.be/m95iSjejpmc"
+        }
+      ]
+    }
+  ]
+}

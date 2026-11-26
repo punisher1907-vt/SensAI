@@ -1,0 +1,157 @@
+{
+  "domain": "Automation Testing",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from testing fundamentals to building real-world automation frameworks using Selenium, API testing, CI/CD pipelines, and industry practices required for entry-level Automation Tester / QA Engineer roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Testing Basics, Manual Testing & QA Fundamentals",
+      "why": "Before automation, you must understand how testing works, how bugs are reported, and how software quality is ensured.",
+      "real_world_example": [
+        "Writing test cases for a login page",
+        "Reporting bugs with proper steps and screenshots",
+        "Testing an e-commerce website manually"
+      ],
+      "job_tasks": [
+        "Understand SDLC, STLC, and defect life cycle",
+        "Write test cases, test scenarios, and bug reports",
+        "Perform functional, regression, and smoke testing"
+      ],
+      "resources": [
+        {
+          "title": "Manual Testing Basics for Beginners",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLDC2A0C8D2EC934C7"
+        },
+        {
+          "title": "Manual Testing Full Course",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLUDwpEzHYYLseflPNg0bUKfLmAbO2JnE9"
+        }
+      ]
+    },
+    {
+      "phase": "Core Development",
+      "weeks": "5-8",
+      "title": "Programming for Automation (Java/Python) + OOP + Git",
+      "why": "Automation testing requires writing clean, reusable code and managing test projects like real software.",
+      "real_world_example": [
+        "Writing reusable login automation methods",
+        "Creating test utilities for waits and screenshots",
+        "Maintaining code changes using GitHub"
+      ],
+      "job_tasks": [
+        "Learn basic programming syntax and logic",
+        "Use OOP concepts like classes, inheritance, and abstraction",
+        "Use Git for version control in automation projects"
+      ],
+      "resources": [
+        {
+          "title": "Java Programming Full Course",
+          "type": "youtube",
+          "link": "https://youtu.be/A74TOX803D0"
+        },
+        {
+          "title": "Python Full Course for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/rfscVS0vtbw"
+        },
+        {
+          "title": "Git & GitHub Crash Course",
+          "type": "youtube",
+          "link": "https://youtu.be/mAFoROnOfHs"
+        }
+      ]
+    },
+    {
+      "phase": "Web Automation",
+      "weeks": "9-12",
+      "title": "Selenium WebDriver + Test Frameworks + POM",
+      "why": "Selenium is the most widely used tool for automating web applications and is required in most automation testing jobs.",
+      "real_world_example": [
+        "Automating login, signup, and checkout flows",
+        "Building a Page Object Model framework",
+        "Generating HTML test execution reports"
+      ],
+      "job_tasks": [
+        "Write Selenium scripts for UI testing",
+        "Implement Page Object Model design pattern",
+        "Handle waits, alerts, frames, and window switching"
+      ],
+      "resources": [
+        {
+          "title": "Selenium Full Course",
+          "type": "youtube",
+          "link": "https://youtu.be/FRn5J31eAMw"
+        },
+        {
+          "title": "Selenium Python Tutorials",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP"
+        }
+      ]
+    },
+    {
+      "phase": "API & Database Testing",
+      "weeks": "13-16",
+      "title": "REST API Automation + SQL Validation",
+      "why": "Modern applications rely heavily on APIs and databases, so testers must validate backend functionality.",
+      "real_world_example": [
+        "Testing login APIs using Postman",
+        "Automating REST APIs using code-based frameworks",
+        "Validating backend data with SQL queries"
+      ],
+      "job_tasks": [
+        "Perform API testing using Postman",
+        "Automate API validation with assertions",
+        "Write SQL queries to verify database records"
+      ],
+      "resources": [
+        {
+          "title": "Postman API Testing Course",
+          "type": "youtube",
+          "link": "https://youtu.be/zp5Jh2FIpF0"
+        },
+        {
+          "title": "REST Assured Tutorials",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLhW3qG5bs-L8xPrBwDv66cTMlFNeUPdJx"
+        },
+        {
+          "title": "SQL Full Course for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/HXV3zeQKqGY"
+        }
+      ]
+    },
+    {
+      "phase": "Framework, CI/CD & Job Preparation",
+      "weeks": "17-20",
+      "title": "Hybrid Framework + Jenkins + Docker + Interviews",
+      "why": "Companies expect automation testers to build frameworks, integrate CI/CD pipelines, and demonstrate real project experience.",
+      "real_world_example": [
+        "Running Selenium tests automatically on Jenkins",
+        "Creating hybrid UI + API automation frameworks",
+        "Preparing real interview-level automation projects"
+      ],
+      "job_tasks": [
+        "Build a complete automation framework with reporting",
+        "Integrate automation with Jenkins pipelines",
+        "Prepare automation interview questions and portfolio projects"
+      ],
+      "resources": [
+        {
+          "title": "Jenkins + Docker Tutorial",
+          "type": "youtube",
+          "link": "https://youtu.be/f4idgaq2VqA"
+        },
+        {
+          "title": "Automation Testing Interview Questions",
+          "type": "youtube",
+          "link": "https://youtu.be/GRZrPeGPvls"
+        }
+      ]
+    }
+  ]
+}

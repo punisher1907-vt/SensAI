@@ -1,0 +1,122 @@
+{
+  "domain": "PMO",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from project management fundamentals to PMO tools, reporting, and automation skills required for entry-level PMO or Project Analyst roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Project Management Basics and PMO Concepts",
+      "why": "PMO roles require a strong understanding of how projects run before working on tools or reports.",
+      "real_world_example": [
+        "Understanding how IT projects are planned and tracked",
+        "Learning roles of project managers, PMO, and stakeholders",
+        "Following project lifecycle from initiation to closure"
+      ],
+      "job_tasks": [
+        "Understand the project lifecycle",
+        "Learn PMO roles and responsibilities",
+        "Track basic project status"
+      ],
+      "resources": [
+        {
+          "title": "Project Management Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=H9d3hW4j5J8"
+        }
+      ]
+    },
+    {
+      "phase": "Core PMO Skills",
+      "weeks": "5-8",
+      "title": "Agile, Scrum and Documentation",
+      "why": "Most organizations follow Agile or hybrid models, and PMO supports governance, coordination, and reporting.",
+      "real_world_example": [
+        "Creating sprint progress reports",
+        "Maintaining RAID logs",
+        "Tracking milestones and deliverables"
+      ],
+      "job_tasks": [
+        "Understand Agile and Scrum frameworks",
+        "Prepare project documentation",
+        "Support sprint and release planning"
+      ],
+      "resources": [
+        {
+          "title": "Agile and Scrum Full Course",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=U0GQm8UeYqA"
+        }
+      ]
+    },
+    {
+      "phase": "Tools and Reporting",
+      "weeks": "9-12",
+      "title": "JIRA, MS Project and Excel Reporting",
+      "why": "PMO professionals rely heavily on tools and reporting dashboards as part of daily project governance.",
+      "real_world_example": [
+        "Tracking tasks and issues in JIRA",
+        "Creating project schedules in MS Project",
+        "Building dashboards and reports in Excel"
+      ],
+      "job_tasks": [
+        "Manage JIRA boards and workflows",
+        "Create Gantt charts and timelines",
+        "Generate weekly and monthly project reports"
+      ],
+      "resources": [
+        {
+          "title": "JIRA Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=7uC4p2g5L1E"
+        }
+      ]
+    },
+    {
+      "phase": "Data and Automation",
+      "weeks": "13-16",
+      "title": "Power BI, Metrics and Basic Automation",
+      "why": "Modern PMOs use data-driven dashboards and automation to reduce manual reporting and improve visibility.",
+      "real_world_example": [
+        "Creating Power BI dashboards for project health",
+        "Automating status reports using Excel",
+        "Tracking KPIs such as schedule and cost variance"
+      ],
+      "job_tasks": [
+        "Build Power BI dashboards",
+        "Track PMO KPIs and metrics",
+        "Automate recurring reports"
+      ],
+      "resources": [
+        {
+          "title": "Power BI Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=3u7MQz1EyPY"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "PMO Projects, Resume and Interview Preparation",
+      "why": "PMO hiring focuses on reporting skills, tool familiarity, governance understanding, and real project exposure.",
+      "real_world_example": [
+        "Creating a mock PMO dashboard",
+        "Building a complete project tracking system",
+        "Preparing PMO interview scenarios"
+      ],
+      "job_tasks": [
+        "Create PMO case-study projects",
+        "Prepare PMO interview questions",
+        "Build a PMO-focused resume"
+      ],
+      "resources": [
+        {
+          "title": "PMO Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=YkN4L9FZ5uM"
+        }
+      ]
+    }
+  ]
+}

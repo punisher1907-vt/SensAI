@@ -1,0 +1,116 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  min-height: 72px;
+  padding: 12px clamp(18px, 4vw, 46px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid rgba(223, 232, 247, 0.95);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 34px rgba(76, 87, 132, 0.1);
+  backdrop-filter: blur(18px);
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-logo {
+  color: #514cf1;
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px;
+  border: 1px solid rgba(223, 232, 247, 0.95);
+  border-radius: 16px;
+  background: #f7f9ff;
+}
+
+.nav-link,
+.nav-btn-danger {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  color: #33415c;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, #5a5cf0, #3d8df5);
+  box-shadow: 0 12px 26px rgba(90, 92, 240, 0.2);
+}
+
+.nav-user {
+  color: #514cf1;
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.nav-btn-danger {
+  color: #111827;
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px #dfe8f7;
+}
+
+.nav-btn-danger:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #5a5cf0, #27bdd5);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(90, 92, 240, 0.2);
+}
+
+@media (max-width: 940px) {
+  .navbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .navbar-left,
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar-left,
+  .navbar-right {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .nav-logo {
+    font-size: 23px;
+  }
+
+  .nav-user {
+    font-size: 13px;
+  }
+}

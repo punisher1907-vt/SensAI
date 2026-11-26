@@ -1,0 +1,252 @@
+{
+  "Data Science": {
+    "description": "Skills commonly required for Data Science roles.",
+    "required_skills": [
+      "python",
+      "pandas",
+      "numpy",
+      "scikit-learn",
+      "machine learning",
+      "statistics",
+      "data visualization",
+      "matplotlib",
+      "seaborn",
+      "sql",
+      "tableau",
+      "power bi"
+    ]
+  },
+
+  "Web Designing": {
+    "description": "Skills commonly required for Web Designing roles.",
+    "required_skills": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "angular",
+      "bootstrap",
+      "responsive design",
+      "ui",
+      "ux",
+      "figma"
+    ]
+  },
+
+  "Java Developer": {
+    "description": "Skills commonly required for Java Developer roles.",
+    "required_skills": [
+      "java",
+      "spring",
+      "spring boot",
+      "hibernate",
+      "mysql",
+      "sql",
+      "rest",
+      "api",
+      "json",
+      "maven",
+      "git",
+      "junit"
+    ]
+  },
+
+  "Business Analyst": {
+    "description": "Skills commonly required for Business Analyst roles.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "data analysis",
+      "tableau",
+      "power bi",
+      "business intelligence",
+      "requirements gathering",
+      "stakeholder management",
+      "jira",
+      "documentation"
+    ]
+  },
+
+  "SAP Developer": {
+    "description": "Skills commonly required for SAP Developer roles.",
+    "required_skills": [
+      "sap",
+      "abap",
+      "sap hana",
+      "sql",
+      "sap fico",
+      "sap mm",
+      "sap sd",
+      "sap basis",
+      "sap ui5"
+    ]
+  },
+
+  "Automation Testing": {
+    "description": "Skills commonly required for Automation Testing roles.",
+    "required_skills": [
+      "selenium",
+      "java",
+      "testng",
+      "automation",
+      "testing",
+      "api testing",
+      "rest",
+      "postman",
+      "jenkins",
+      "git",
+      "maven"
+    ]
+  },
+
+  "Python Developer": {
+    "description": "Skills commonly required for Python Developer roles.",
+    "required_skills": [
+      "python",
+      "django",
+      "flask",
+      "fastapi",
+      "rest",
+      "api",
+      "sql",
+      "postgresql",
+      "mongodb",
+      "docker",
+      "git",
+      "pytest"
+    ]
+  },
+
+  "DevOps Engineer": {
+    "description": "Skills commonly required for DevOps roles.",
+    "required_skills": [
+      "linux",
+      "docker",
+      "kubernetes",
+      "aws",
+      "jenkins",
+      "git",
+      "ansible",
+      "terraform",
+      "ci/cd",
+      "shell scripting"
+    ]
+  },
+
+  "Network Security Engineer": {
+    "description": "Skills commonly required for Network Security roles.",
+    "required_skills": [
+      "networking",
+      "cybersecurity",
+      "firewalls",
+      "intrusion detection",
+      "penetration testing",
+      "wireshark",
+      "tcp/ip",
+      "linux",
+      "python"
+    ]
+  },
+
+  "PMO": {
+    "description": "Skills commonly required for Project Management Office roles.",
+    "required_skills": [
+      "project management",
+      "risk management",
+      "budgeting",
+      "stakeholder management",
+      "project planning",
+      "jira",
+      "documentation",
+      "reporting"
+    ]
+  },
+
+  "Database": {
+    "description": "Skills commonly required for Database roles.",
+    "required_skills": [
+      "sql",
+      "mysql",
+      "postgresql",
+      "oracle",
+      "mongodb",
+      "database design",
+      "database optimization",
+      "backup",
+      "replication"
+    ]
+  },
+
+  "Hadoop": {
+    "description": "Skills commonly required for Big Data roles.",
+    "required_skills": [
+      "hadoop",
+      "spark",
+      "hive",
+      "pig",
+      "scala",
+      "python",
+      "sql",
+      "kafka",
+      "hdfs"
+    ]
+  },
+
+  "ETL Developer": {
+    "description": "Skills commonly required for ETL roles.",
+    "required_skills": [
+      "etl",
+      "sql",
+      "informatica",
+      "ssis",
+      "data warehousing",
+      "data integration",
+      "oracle",
+      "mysql"
+    ]
+  },
+
+  "DotNet Developer": {
+    "description": "Skills commonly required for .NET Developer roles.",
+    "required_skills": [
+      "c#",
+      ".net",
+      "asp.net",
+      "sql server",
+      "rest",
+      "api",
+      "javascript",
+      "html",
+      "css",
+      "entity framework"
+    ]
+  },
+
+  "Blockchain": {
+    "description": "Skills commonly required for Blockchain roles.",
+    "required_skills": [
+      "blockchain",
+      "solidity",
+      "ethereum",
+      "smart contracts",
+      "web3",
+      "cryptography",
+      "node",
+      "javascript"
+    ]
+  },
+
+  "Testing": {
+    "description": "Skills commonly required for Software Testing roles.",
+    "required_skills": [
+      "testing",
+      "manual testing",
+      "test cases",
+      "bug tracking",
+      "jira",
+      "selenium",
+      "automation",
+      "api testing"
+    ]
+  }
+}

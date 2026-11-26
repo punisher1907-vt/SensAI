@@ -1,0 +1,122 @@
+{
+  "domain": "Network Security",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from networking fundamentals to hands-on network security, monitoring, and defensive skills required for entry-level Network Security or SOC Analyst roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Networking Basics and Internet Fundamentals",
+      "why": "You cannot secure a network unless you clearly understand how networks function and communicate.",
+      "real_world_example": [
+        "Understanding how devices communicate over the internet",
+        "Analyzing IP addresses and ports",
+        "Understanding how websites load and respond"
+      ],
+      "job_tasks": [
+        "Understand the TCP/IP model",
+        "Learn IP addressing and subnetting",
+        "Understand DNS, HTTP, and HTTPS protocols"
+      ],
+      "resources": [
+        {
+          "title": "Computer Networking Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=qiQR5rTSshw"
+        }
+      ]
+    },
+    {
+      "phase": "Security Basics",
+      "weeks": "5-8",
+      "title": "Network Security Fundamentals",
+      "why": "Security fundamentals form the backbone of all defensive and offensive cybersecurity roles.",
+      "real_world_example": [
+        "Understanding common cyber attacks",
+        "Identifying vulnerabilities in networks",
+        "Learning how attackers exploit weak systems"
+      ],
+      "job_tasks": [
+        "Understand the CIA triad",
+        "Learn firewalls, IDS, and IPS concepts",
+        "Understand malware, phishing, and social engineering"
+      ],
+      "resources": [
+        {
+          "title": "Cyber Security Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=U_P23SqJaDc"
+        }
+      ]
+    },
+    {
+      "phase": "Network Defense",
+      "weeks": "9-12",
+      "title": "Firewalls, Monitoring and Linux Security",
+      "why": "Most network security work involves monitoring traffic, configuring defenses, and securing Linux-based systems.",
+      "real_world_example": [
+        "Configuring firewall rules",
+        "Monitoring network traffic patterns",
+        "Securing Linux servers"
+      ],
+      "job_tasks": [
+        "Configure firewall rules and policies",
+        "Use Wireshark for packet analysis",
+        "Work with Linux security fundamentals"
+      ],
+      "resources": [
+        {
+          "title": "Wireshark and Network Analysis Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=TkCSr30UojM"
+        }
+      ]
+    },
+    {
+      "phase": "Threat Detection",
+      "weeks": "13-16",
+      "title": "SOC Tools, SIEM and Incident Response",
+      "why": "Entry-level cybersecurity roles often begin in Security Operations Centers where monitoring and incident handling are essential.",
+      "real_world_example": [
+        "Analyzing real-time security alerts",
+        "Investigating suspicious network behavior",
+        "Responding to simulated security incidents"
+      ],
+      "job_tasks": [
+        "Work with SIEM monitoring tools",
+        "Analyze logs, alerts, and anomalies",
+        "Understand the incident response lifecycle"
+      ],
+      "resources": [
+        {
+          "title": "SOC Analyst Training – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=H0G6Z4yH7oU"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Hands-on Labs, Certifications and Interview Preparation",
+      "why": "Security hiring focuses heavily on practical labs, real-world scenarios, and certification readiness.",
+      "real_world_example": [
+        "Securing a small office network environment",
+        "Creating a personal network security lab",
+        "Preparing for SOC analyst interview scenarios"
+      ],
+      "job_tasks": [
+        "Build a home cybersecurity lab",
+        "Prepare for Network Security interviews",
+        "Learn fundamentals of security certifications"
+      ],
+      "resources": [
+        {
+          "title": "Network Security Interview Questions",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=2QyQX0Y7k5E"
+        }
+      ]
+    }
+  ]
+}

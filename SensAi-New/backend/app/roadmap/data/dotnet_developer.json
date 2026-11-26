@@ -1,0 +1,122 @@
+{
+  "domain": ".NET Developer",
+  "duration": "5 Months",
+  "overview": "This roadmap guides learners through the C# programming language and the ASP.NET Core ecosystem to build enterprise-grade web applications required for entry-level .NET Developer roles.",
+  "timeline": [
+    {
+      "phase": "C# Fundamentals",
+      "weeks": "1-4",
+      "title": "C# Language and Object-Oriented Programming",
+      "why": "C# forms the foundation of the .NET ecosystem, and strong OOP knowledge is essential for scalable and maintainable enterprise software.",
+      "real_world_example": [
+        "Building a calculator using classes",
+        "Implementing interfaces for a payment system",
+        "Handling exceptions in a banking application"
+      ],
+      "job_tasks": [
+        "Write clean and asynchronous C# code",
+        "Use LINQ for data manipulation",
+        "Debug and troubleshoot .NET applications"
+      ],
+      "resources": [
+        {
+          "title": "C# Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=GhQdlIFylQ8"
+        }
+      ]
+    },
+    {
+      "phase": "Web Development",
+      "weeks": "5-8",
+      "title": "ASP.NET Core and Entity Framework Core",
+      "why": "ASP.NET Core is widely used for building secure APIs, web services, and enterprise web applications in the industry.",
+      "real_world_example": [
+        "Building a REST API for an e-commerce system",
+        "Mapping relational databases using Entity Framework Core",
+        "Implementing JWT-based authentication"
+      ],
+      "job_tasks": [
+        "Develop Web APIs using ASP.NET Core",
+        "Connect applications to SQL Server databases",
+        "Implement middleware and dependency injection"
+      ],
+      "resources": [
+        {
+          "title": "Ultimate .NET Roadmap 2025",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=2ejZ2bHZVFM"
+        }
+      ]
+    },
+    {
+      "phase": "Frontend Integration",
+      "weeks": "9-12",
+      "title": "Razor Pages, MVC and Basic Frontend Integration",
+      "why": "Enterprise .NET applications often combine backend logic with MVC or Razor-based frontend rendering.",
+      "real_world_example": [
+        "Building MVC-based web applications",
+        "Creating dynamic Razor views",
+        "Integrating forms and validation with backend APIs"
+      ],
+      "job_tasks": [
+        "Build MVC architecture applications",
+        "Create dynamic Razor views and layouts",
+        "Handle form validation and user input securely"
+      ],
+      "resources": [
+        {
+          "title": "ASP.NET Core MVC Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=C5cnZ-gZy2I"
+        }
+      ]
+    },
+    {
+      "phase": "Advanced Backend Concepts",
+      "weeks": "13-16",
+      "title": "Authentication, Authorization and Microservices Basics",
+      "why": "Modern enterprise systems require secure authentication mechanisms and scalable microservice-based architectures.",
+      "real_world_example": [
+        "Implementing role-based authentication",
+        "Securing APIs using JWT tokens",
+        "Designing basic microservice communication"
+      ],
+      "job_tasks": [
+        "Implement authentication and authorization",
+        "Secure APIs using tokens and middleware",
+        "Understand microservices architecture fundamentals"
+      ],
+      "resources": [
+        {
+          "title": ".NET Microservices Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=DgVjEo3OGBI"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Real Projects, Deployment and Interview Preparation",
+      "why": "Recruiters evaluate .NET developers based on real-world applications, deployment experience, and backend problem-solving ability.",
+      "real_world_example": [
+        "Building a full-stack .NET web application",
+        "Deploying APIs to cloud platforms",
+        "Preparing .NET technical interview scenarios"
+      ],
+      "job_tasks": [
+        "Create production-ready .NET projects",
+        "Deploy applications using cloud or hosting platforms",
+        "Prepare for .NET developer interviews"
+      ],
+      "resources": [
+        {
+          "title": ".NET Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=9XwYkYkP2kI"
+        }
+      ]
+    }
+  ]
+}

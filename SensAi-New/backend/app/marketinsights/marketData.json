@@ -1,0 +1,464 @@
+{
+  "Automation Testing": {
+    "salaryLPA": { "min": 48.76, "avg": 86.63, "max": 124.5 },
+    "jobsAvailable": 1844,
+    "sourceRole": "General IT",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 21,
+      "Feb": 27,
+      "Mar": 25,
+      "Apr": 23,
+      "May": 18,
+      "Jun": 18,
+      "Jul": 24,
+      "Aug": 23,
+      "Sep": 20,
+      "Oct": 17,
+      "Nov": 26,
+      "Dec": 23
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Trend is 0. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Blockchain": {
+    "salaryLPA": { "min": 58.1, "avg": 101.67, "max": 145.25 },
+    "jobsAvailable": 601,
+    "sourceRole": "Backend Developer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 243,
+      "Feb": 167,
+      "Mar": 272,
+      "Apr": 257,
+      "May": 188,
+      "Jun": 185,
+      "Jul": 177,
+      "Aug": 250,
+      "Sep": 333,
+      "Oct": 185,
+      "Nov": 198,
+      "Dec": 223
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Trend is 0. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Business Analyst": {
+    "salaryLPA": { "min": 8.0, "avg": 10.0, "max": 12.0 },
+    "jobsAvailable": 1414,
+    "hiringLastYearMonthly": {
+      "Jan": 1989,
+      "Feb": 1163,
+      "Mar": 1078,
+      "Apr": 1271,
+      "May": 987,
+      "Jun": 1079,
+      "Jul": 1320,
+      "Aug": 1799,
+      "Sep": 1488,
+      "Oct": 1124,
+      "Nov": 1178,
+      "Dec": 1425
+    },
+    "coverage": {
+      "minDate": "2024-12-23",
+      "maxDate": "2025-01-22",
+      "note": "Dataset only contains Dec 2024 and Jan 2025 postings. Other months are 0.",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    },
+    "dataSource": "India dataset (real postings)"
+  },
+
+  "Cloud Computing": {
+    "salaryLPA": { "min": 45.5, "avg": 78.2, "max": 118.9 },
+    "jobsAvailable": 1980,
+    "sourceRole": "Cloud Engineer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 210,
+      "Feb": 198,
+      "Mar": 235,
+      "Apr": 221,
+      "May": 246,
+      "Jun": 270,
+      "Jul": 289,
+      "Aug": 276,
+      "Sep": 255,
+      "Oct": 232,
+      "Nov": 218,
+      "Dec": 201
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Database": {
+    "salaryLPA": { "min": 42.0, "avg": 72.5, "max": 110.4 },
+    "jobsAvailable": 1265,
+    "sourceRole": "Database Administrator",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 155,
+      "Feb": 143,
+      "Mar": 168,
+      "Apr": 162,
+      "May": 179,
+      "Jun": 201,
+      "Jul": 214,
+      "Aug": 207,
+      "Sep": 191,
+      "Oct": 176,
+      "Nov": 160,
+      "Dec": 148
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Data Science": {
+    "salaryLPA": { "min": 8.0, "avg": 10.0, "max": 12.0 },
+    "jobsAvailable": 7229,
+    "hiringLastYearMonthly": {
+      "Jan": 2117,
+      "Feb": 1893,
+      "Mar": 1408,
+      "Apr": 1669,
+      "May": 1734,
+      "Jun": 1281,
+      "Jul": 1320,
+      "Aug": 1376,
+      "Sep": 1358,
+      "Oct": 1746,
+      "Nov": 1384,
+      "Dec": 2112
+    },
+    "coverage": {
+      "minDate": "2024-12-23",
+      "maxDate": "2025-01-22",
+      "note": "Dataset only contains Dec 2024 and Jan 2025 postings. Other months are 0.",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    },
+    "dataSource": "India dataset (real postings)"
+  },
+
+  "DevOps Engineer": {
+    "salaryLPA": { "min": 50.04, "avg": 96.81, "max": 143.59 },
+    "jobsAvailable": 462,
+    "sourceRole": "DevOps Engineer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 387,
+      "Feb": 298,
+      "Mar": 467,
+      "Apr": 341,
+      "May": 420,
+      "Jun": 351,
+      "Jul": 381,
+      "Aug": 423,
+      "Sep": 361,
+      "Oct": 392,
+      "Nov": 397,
+      "Dec": 327
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "DotNet Developer": {
+    "salaryLPA": { "min": 46.8, "avg": 82.1, "max": 126.0 },
+    "jobsAvailable": 1760,
+    "sourceRole": "Software Developer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 190,
+      "Feb": 210,
+      "Mar": 230,
+      "Apr": 225,
+      "May": 245,
+      "Jun": 275,
+      "Jul": 290,
+      "Aug": 281,
+      "Sep": 260,
+      "Oct": 238,
+      "Nov": 215,
+      "Dec": 188
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "ETL Developer": {
+    "salaryLPA": { "min": 63.27, "avg": 110.9, "max": 158.53 },
+    "jobsAvailable": 604,
+    "sourceRole": "Data Analyst",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 1506,
+      "Feb": 1558,
+      "Mar": 1461,
+      "Apr": 1921,
+      "May": 1532,
+      "Jun": 1469,
+      "Jul": 1360,
+      "Aug": 1881,
+      "Sep": 1710,
+      "Oct": 1685,
+      "Nov": 1354,
+      "Dec": 1899
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Hadoop": {
+    "salaryLPA": { "min": 55.0, "avg": 95.2, "max": 142.8 },
+    "jobsAvailable": 740,
+    "sourceRole": "Big Data Engineer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 62,
+      "Feb": 71,
+      "Mar": 85,
+      "Apr": 79,
+      "May": 88,
+      "Jun": 102,
+      "Jul": 110,
+      "Aug": 106,
+      "Sep": 98,
+      "Oct": 90,
+      "Nov": 78,
+      "Dec": 65
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Java Developer": {
+    "salaryLPA": { "min": 58.1, "avg": 101.67, "max": 145.25 },
+    "jobsAvailable": 601,
+    "sourceRole": "Backend Developer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 174,
+      "Feb": 205,
+      "Mar": 179,
+      "Apr": 261,
+      "May": 235,
+      "Jun": 202,
+      "Jul": 172,
+      "Aug": 269,
+      "Sep": 222,
+      "Oct": 173,
+      "Nov": 200,
+      "Dec": 202
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Network Security Engineer": {
+    "salaryLPA": { "min": 8.0, "avg": 10.0, "max": 12.0 },
+    "jobsAvailable": 1442,
+    "hiringLastYearMonthly": {
+      "Jan": 1021,
+      "Feb": 1172,
+      "Mar": 1123,
+      "Apr": 1254,
+      "May": 1036,
+      "Jun": 851,
+      "Jul": 1118,
+      "Aug": 1518,
+      "Sep": 1179,
+      "Oct": 1163,
+      "Nov": 1188,
+      "Dec": 1421
+    },
+    "coverage": {
+      "minDate": "2024-12-23",
+      "maxDate": "2025-01-22",
+      "note": "Dataset only contains Dec 2024 and Jan 2025 postings. Other months are 0.",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    },
+    "dataSource": "India dataset (real postings)"
+  },
+
+  "PMO": {
+    "salaryLPA": { "min": 48.76, "avg": 86.63, "max": 124.5 },
+    "jobsAvailable": 1844,
+    "sourceRole": "General IT",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 36,
+      "Feb": 40,
+      "Mar": 35,
+      "Apr": 35,
+      "May": 34,
+      "Jun": 27,
+      "Jul": 39,
+      "Aug": 42,
+      "Sep": 23,
+      "Oct": 28,
+      "Nov": 27,
+      "Dec": 37
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Python Developer": {
+    "salaryLPA": { "min": 58.1, "avg": 101.67, "max": 145.25 },
+    "jobsAvailable": 601,
+    "sourceRole": "Backend Developer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 59,
+      "Feb": 65,
+      "Mar": 78,
+      "Apr": 57,
+      "May": 62,
+      "Jun": 73,
+      "Jul": 62,
+      "Aug": 78,
+      "Sep": 56,
+      "Oct": 56,
+      "Nov": 51,
+      "Dec": 58
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "SAP Developer": {
+    "salaryLPA": { "min": 58.1, "avg": 101.67, "max": 145.25 },
+    "jobsAvailable": 601,
+    "sourceRole": "Backend Developer",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 179,
+      "Feb": 261,
+      "Mar": 248,
+      "Apr": 229,
+      "May": 255,
+      "Jun": 248,
+      "Jul": 182,
+      "Aug": 224,
+      "Sep": 238,
+      "Oct": 181,
+      "Nov": 257,
+      "Dec": 219
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Testing": {
+    "salaryLPA": { "min": 48.76, "avg": 86.63, "max": 124.5 },
+    "jobsAvailable": 1844,
+    "sourceRole": "General IT",
+    "dataSource": "USA dataset (mapped)",
+    "hiringLastYearMonthly": {
+      "Jan": 265,
+      "Feb": 276,
+      "Mar": 209,
+      "Apr": 185,
+      "May": 199,
+      "Jun": 222,
+      "Jul": 224,
+      "Aug": 244,
+      "Sep": 223,
+      "Oct": 267,
+      "Nov": 271,
+      "Dec": 173
+    },
+    "coverage": {
+      "note": "No India postings found for this role in dataset. Salary is from USA dataset converted to INR (mapped).",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    }
+  },
+
+  "Web Designing": {
+    "salaryLPA": { "min": 8.0, "avg": 10.0, "max": 12.0 },
+    "jobsAvailable": 3309,
+    "hiringLastYearMonthly": {
+      "Jan": 1395,
+      "Feb": 705,
+      "Mar": 672,
+      "Apr": 604,
+      "May": 568,
+      "Jun": 644,
+      "Jul": 749,
+      "Aug": 579,
+      "Sep": 966,
+      "Oct": 856,
+      "Nov": 639,
+      "Dec": 914
+    },
+    "coverage": {
+      "minDate": "2024-12-23",
+      "maxDate": "2025-01-22",
+      "note": "Dataset only contains Dec 2024 and Jan 2025 postings. Other months are 0.",
+      "indeedMonths": ["Jul", "Aug", "Sep"],
+      "indeedDataset": "Indeed IN sample 2021-07 to 2021-09 (30k)",
+      "note2": "Months other than Jul/Aug/Sep (Indeed) and Dec/Jan (India dataset) are synthetically generated for continuity."
+    },
+    "dataSource": "India dataset (real postings)"
+  }
+}

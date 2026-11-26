@@ -1,0 +1,122 @@
+{
+  "domain": "Web Design",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from HTML and CSS fundamentals to building responsive, modern websites suitable for entry-level web designer roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "HTML Basics and Page Structure",
+      "why": "HTML forms the backbone of every website, and without strong structure, design skills cannot be applied effectively.",
+      "real_world_example": [
+        "Creating a personal portfolio webpage",
+        "Building static landing pages",
+        "Structuring content for blogs and websites"
+      ],
+      "job_tasks": [
+        "Create semantic HTML layouts",
+        "Use forms, tables, images, and links",
+        "Write clean and accessible HTML code"
+      ],
+      "resources": [
+        {
+          "title": "HTML Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=pQN-pnXPaVg"
+        }
+      ]
+    },
+    {
+      "phase": "Styling Core",
+      "weeks": "5-8",
+      "title": "CSS Fundamentals and Layout Design",
+      "why": "CSS controls layout, colors, spacing, and responsiveness, which are core skills for any web designer.",
+      "real_world_example": [
+        "Designing a responsive homepage",
+        "Styling navigation bars and footers",
+        "Creating card-based layouts"
+      ],
+      "job_tasks": [
+        "Style web pages using CSS",
+        "Use Flexbox and Grid layouts",
+        "Apply fonts, colors, and spacing effectively"
+      ],
+      "resources": [
+        {
+          "title": "CSS Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=OXGznpKZ_sA"
+        }
+      ]
+    },
+    {
+      "phase": "Responsive Design",
+      "weeks": "9-12",
+      "title": "Responsive Web Design and Media Queries",
+      "why": "Modern websites must function properly across mobile, tablet, and desktop devices.",
+      "real_world_example": [
+        "Building a mobile-friendly portfolio website",
+        "Designing a responsive blog layout",
+        "Creating adaptive navigation menus"
+      ],
+      "job_tasks": [
+        "Design mobile-first layouts",
+        "Use media queries effectively",
+        "Ensure cross-device compatibility"
+      ],
+      "resources": [
+        {
+          "title": "Responsive Web Design – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=srvUrASNj0s"
+        }
+      ]
+    },
+    {
+      "phase": "Design Tools and UI",
+      "weeks": "13-16",
+      "title": "UI Design Principles and Tools",
+      "why": "Web designers must understand visual hierarchy, UX basics, and professional design tools to create user-friendly interfaces.",
+      "real_world_example": [
+        "Designing website mockups in Figma",
+        "Creating reusable UI components such as buttons and cards",
+        "Improving readability and user experience"
+      ],
+      "job_tasks": [
+        "Apply UI and UX design principles",
+        "Convert designs into HTML and CSS",
+        "Maintain consistent visual styling across pages"
+      ],
+      "resources": [
+        {
+          "title": "Figma UI Design Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=FTFaQWZBqQ8"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Projects, Deployment and Career Preparation",
+      "why": "Employers evaluate web designers based on live projects, portfolio quality, and real design work rather than certificates alone.",
+      "real_world_example": [
+        "Deploying a portfolio website using GitHub Pages",
+        "Creating multiple themed websites",
+        "Showcasing design projects online"
+      ],
+      "job_tasks": [
+        "Build and deploy complete websites",
+        "Create a professional design portfolio",
+        "Prepare for web design interviews"
+      ],
+      "resources": [
+        {
+          "title": "GitHub Pages Deployment Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=QyFcl_Fba-k"
+        }
+      ]
+    }
+  ]
+}

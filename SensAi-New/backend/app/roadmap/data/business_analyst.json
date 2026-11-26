@@ -1,0 +1,147 @@
+{
+  "domain": "Business Analyst",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from business analysis fundamentals to real-world requirement gathering, documentation, data analysis, stakeholder communication, and project delivery skills required for entry-level Business Analyst roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Business Analyst Basics, SDLC & Requirement Fundamentals",
+      "why": "A Business Analyst must understand how software and business processes work before writing requirements or working with stakeholders.",
+      "real_world_example": [
+        "Understanding how a banking app works end-to-end",
+        "Creating a simple business process flow for an online order system",
+        "Writing basic requirements for a login system"
+      ],
+      "job_tasks": [
+        "Understand BA roles and responsibilities",
+        "Learn SDLC, Agile, and Waterfall basics",
+        "Write basic requirements such as BRD, FRD, and user stories"
+      ],
+      "resources": [
+        {
+          "title": "Business Analyst Full Course – Simplilearn",
+          "type": "youtube",
+          "link": "https://youtu.be/UBVzucVpG7k"
+        },
+        {
+          "title": "Business Analysis Fundamentals Training",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLEiEAq2VkUUIhyGLSiEzotDRF0hc1xbiN"
+        }
+      ]
+    },
+    {
+      "phase": "Core Skills",
+      "weeks": "5-8",
+      "title": "Requirement Gathering, Documentation & Communication",
+      "why": "Most BA work involves converting stakeholder needs into clear documentation for developers and testers.",
+      "real_world_example": [
+        "Conducting stakeholder interviews for a CRM system",
+        "Writing user stories and acceptance criteria",
+        "Preparing meeting notes and documentation"
+      ],
+      "job_tasks": [
+        "Gather and analyze requirements",
+        "Write user stories, epics, and acceptance criteria",
+        "Prepare BRD, FRD, and SRS documents"
+      ],
+      "resources": [
+        {
+          "title": "User Stories & Acceptance Criteria in Agile",
+          "type": "youtube",
+          "link": "https://youtu.be/q26147zlcMU"
+        },
+        {
+          "title": "Business Requirement Document Tutorial",
+          "type": "youtube",
+          "link": "https://youtu.be/em-DP6XlSMI"
+        }
+      ]
+    },
+    {
+      "phase": "Data & Tools",
+      "weeks": "9-12",
+      "title": "Excel, SQL & Data Analysis for Business Analysts",
+      "why": "Companies expect Business Analysts to analyze data, validate reports, and support decision-making using Excel and SQL.",
+      "real_world_example": [
+        "Creating dashboards in Excel for sales data",
+        "Writing SQL queries to find customer trends",
+        "Validating business reports using database data"
+      ],
+      "job_tasks": [
+        "Use Excel for analysis including pivot tables and charts",
+        "Write SQL queries for reporting and validation",
+        "Understand KPIs, metrics, and data-driven decision making"
+      ],
+      "resources": [
+        {
+          "title": "Excel Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=Vl0H-qTclOg"
+        },
+        {
+          "title": "SQL Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=HXV3zeQKqGY"
+        }
+      ]
+    },
+    {
+      "phase": "BA in Real Projects",
+      "weeks": "13-16",
+      "title": "Agile BA, Jira, Process Modeling & Wireframing",
+      "why": "Modern BA roles require Agile practices, tool usage such as Jira, process modeling, and collaboration with product and development teams.",
+      "real_world_example": [
+        "Managing user stories in Jira",
+        "Creating BPMN or process flow diagrams",
+        "Building wireframes for mobile or web applications"
+      ],
+      "job_tasks": [
+        "Work in Agile Scrum environments",
+        "Use Jira and Confluence for tracking and documentation",
+        "Create process flows, use cases, and wireframes"
+      ],
+      "resources": [
+        {
+          "title": "Jira Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://youtu.be/nHuhojfjeUY"
+        },
+        {
+          "title": "BPMN Process Modeling Playlist",
+          "type": "youtube",
+          "link": "https://youtube.com/playlist?list=PLImYgfK1D4Xl8AUW1MAAoNCbNt9vk1jC5"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio & Job Preparation",
+      "weeks": "17-20",
+      "title": "Case Studies, Portfolio & Interview Preparation",
+      "why": "Recruiters evaluate Business Analysts based on communication, documentation quality, and real project case studies.",
+      "real_world_example": [
+        "Creating a BA case study for an e-commerce system",
+        "Preparing full BRD and user story documentation",
+        "Practicing BA interview scenarios"
+      ],
+      "job_tasks": [
+        "Build 2–3 BA case study projects",
+        "Prepare interview questions and situational answers",
+        "Create a professional resume and LinkedIn profile"
+      ],
+      "resources": [
+        {
+          "title": "Business Analyst Interview Questions",
+          "type": "youtube",
+          "link": "https://youtu.be/6a2Mpn5L4tc"
+        },
+        {
+          "title": "How to Create a Business Analyst Portfolio",
+          "type": "youtube",
+          "link": "https://youtu.be/Qi9K5eSrai4"
+        }
+      ]
+    }
+  ]
+}

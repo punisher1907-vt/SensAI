@@ -1,0 +1,122 @@
+{
+  "domain": "Testing",
+  "duration": "5 Months",
+  "overview": "This roadmap guides a beginner from software testing fundamentals to manual and basic automation testing skills required for entry-level QA or Software Tester roles.",
+  "timeline": [
+    {
+      "phase": "Foundation",
+      "weeks": "1-4",
+      "title": "Software Testing Basics and SDLC",
+      "why": "Understanding testing concepts and the software lifecycle is mandatory before working on real applications.",
+      "real_world_example": [
+        "Testing a login form manually",
+        "Finding bugs in a sample website",
+        "Writing basic test cases for a signup page"
+      ],
+      "job_tasks": [
+        "Understand SDLC and STLC",
+        "Identify bugs and defects",
+        "Write simple test cases"
+      ],
+      "resources": [
+        {
+          "title": "Software Testing Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=7k7ETzqOxn8"
+        }
+      ]
+    },
+    {
+      "phase": "Manual Testing",
+      "weeks": "5-8",
+      "title": "Manual Testing Techniques and Documentation",
+      "why": "Most entry-level testing roles begin with strong manual testing and documentation skills.",
+      "real_world_example": [
+        "Writing test scenarios for e-commerce websites",
+        "Performing functional and regression testing",
+        "Reporting bugs using structured formats"
+      ],
+      "job_tasks": [
+        "Create test cases and test plans",
+        "Perform functional, smoke, and regression testing",
+        "Log bugs with severity and priority"
+      ],
+      "resources": [
+        {
+          "title": "Manual Testing Tutorial for Beginners",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=2Vj-8Y8x0cY"
+        }
+      ]
+    },
+    {
+      "phase": "Tools and SQL",
+      "weeks": "9-12",
+      "title": "Testing Tools, SQL and Agile Practices",
+      "why": "QA engineers must work with databases, bug-tracking tools, and Agile development teams.",
+      "real_world_example": [
+        "Writing SQL queries to validate backend data",
+        "Using JIRA to track bugs",
+        "Participating in Agile sprint testing"
+      ],
+      "job_tasks": [
+        "Write basic SQL queries",
+        "Use bug tracking tools such as JIRA",
+        "Understand Agile and Scrum processes"
+      ],
+      "resources": [
+        {
+          "title": "SQL for Testers – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=HXV3zeQKqGY"
+        }
+      ]
+    },
+    {
+      "phase": "Automation Basics",
+      "weeks": "13-16",
+      "title": "Automation Testing with Selenium",
+      "why": "Automation testing improves efficiency and significantly increases job opportunities and salary growth.",
+      "real_world_example": [
+        "Automating login and form validation",
+        "Running test scripts across browsers",
+        "Performing regression automation"
+      ],
+      "job_tasks": [
+        "Write Selenium automation scripts",
+        "Understand basic test frameworks",
+        "Execute automated test cases"
+      ],
+      "resources": [
+        {
+          "title": "Selenium Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=j7VZsCCnptM"
+        }
+      ]
+    },
+    {
+      "phase": "Portfolio and Job Preparation",
+      "weeks": "17-20",
+      "title": "Projects, Resume and Interview Preparation",
+      "why": "Recruiters evaluate candidates based on hands-on testing experience and understanding of real defects.",
+      "real_world_example": [
+        "Testing a real web application end-to-end",
+        "Creating a QA portfolio on GitHub",
+        "Practicing mock testing interviews"
+      ],
+      "job_tasks": [
+        "Create real testing projects",
+        "Prepare QA interview questions",
+        "Build a resume highlighting testing skills"
+      ],
+      "resources": [
+        {
+          "title": "Software Testing Interview Questions",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=H0GxNnYJ6DQ"
+        }
+      ]
+    }
+  ]
+}

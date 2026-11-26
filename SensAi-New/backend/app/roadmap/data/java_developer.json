@@ -1,0 +1,122 @@
+{
+  "domain": "Java Developer",
+  "duration": "5 Months",
+  "overview": "This roadmap guides learners from Java programming fundamentals to building enterprise backend applications using Spring Boot and modern development practices required for entry-level Java Developer roles.",
+  "timeline": [
+    {
+      "phase": "Java Foundations",
+      "weeks": "1-4",
+      "title": "Core Java and Object-Oriented Programming",
+      "why": "Java and OOP concepts form the backbone of enterprise software development.",
+      "real_world_example": [
+        "Building console-based applications",
+        "Using classes and inheritance in real programs",
+        "Handling exceptions in enterprise scenarios"
+      ],
+      "job_tasks": [
+        "Write clean Java programs",
+        "Use OOP concepts effectively",
+        "Debug and troubleshoot Java code"
+      ],
+      "resources": [
+        {
+          "title": "Java Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=grEKMHGYyns"
+        }
+      ]
+    },
+    {
+      "phase": "Advanced Java",
+      "weeks": "5-8",
+      "title": "Collections, Multithreading and JDBC",
+      "why": "Enterprise applications rely on efficient data structures, concurrency, and database connectivity.",
+      "real_world_example": [
+        "Using collections for data handling",
+        "Running parallel threads in applications",
+        "Connecting Java apps to relational databases"
+      ],
+      "job_tasks": [
+        "Work with Java Collections Framework",
+        "Implement multithreading",
+        "Connect applications using JDBC"
+      ],
+      "resources": [
+        {
+          "title": "Advanced Java Programming Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=UmnCZ7-9yDY"
+        }
+      ]
+    },
+    {
+      "phase": "Backend Development",
+      "weeks": "9-12",
+      "title": "Spring Boot, REST APIs and JPA",
+      "why": "Spring Boot is the industry standard for building scalable backend services in Java.",
+      "real_world_example": [
+        "Building REST APIs using Spring Boot",
+        "Mapping databases using JPA/Hibernate",
+        "Implementing authentication in backend systems"
+      ],
+      "job_tasks": [
+        "Develop RESTful services",
+        "Use Spring Data JPA for persistence",
+        "Structure enterprise backend applications"
+      ],
+      "resources": [
+        {
+          "title": "Spring Boot Full Course – freeCodeCamp",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=vtPkZShrvXQ"
+        }
+      ]
+    },
+    {
+      "phase": "Microservices and Deployment",
+      "weeks": "13-16",
+      "title": "Microservices Architecture, Docker and Cloud Basics",
+      "why": "Modern Java applications are built using microservices and deployed in containerized cloud environments.",
+      "real_world_example": [
+        "Creating multiple Spring Boot microservices",
+        "Containerizing apps with Docker",
+        "Deploying services to cloud platforms"
+      ],
+      "job_tasks": [
+        "Design microservice architectures",
+        "Containerize Java applications",
+        "Deploy backend services to cloud"
+      ],
+      "resources": [
+        {
+          "title": "Java Microservices Tutorial",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=1a6H5t7K4Kc"
+        }
+      ]
+    },
+    {
+      "phase": "Projects and Job Preparation",
+      "weeks": "17-20",
+      "title": "Enterprise Projects, Resume and Interview Preparation",
+      "why": "Recruiters evaluate Java developers through real backend projects and strong problem-solving ability.",
+      "real_world_example": [
+        "Building a full-stack Java web application",
+        "Deploying Spring Boot APIs",
+        "Preparing Java interview scenarios"
+      ],
+      "job_tasks": [
+        "Create production-ready Java projects",
+        "Document architecture and APIs",
+        "Prepare for Java developer interviews"
+      ],
+      "resources": [
+        {
+          "title": "Java Interview Questions and Answers",
+          "type": "youtube",
+          "link": "https://www.youtube.com/watch?v=GoXwIVyNvX0"
+        }
+      ]
+    }
+  ]
+}

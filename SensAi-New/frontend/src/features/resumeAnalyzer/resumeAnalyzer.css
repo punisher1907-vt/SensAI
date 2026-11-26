@@ -1,0 +1,175 @@
+/* ===== PAGE ===== */
+.resume-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+  padding: 80px 20px;
+
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+/* ===== CARD ===== */
+.resume-card {
+  width: 100%;
+  max-width: 720px;   /* 🔥 increased */
+
+  background: #ffffff;
+
+  padding: 48px;      /* 🔥 more spacing */
+
+  border-radius: 18px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.08),
+    0 10px 20px rgba(0,0,0,0.04);
+
+  transition: all 0.3s ease;
+}
+
+.resume-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== TITLE ===== */
+.resume-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+
+  color: #0f172a;
+}
+
+.resume-subtitle {
+  color: #64748b;
+  margin-bottom: 32px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ===== FORM ===== */
+.resume-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ===== INPUT GROUP ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* ===== INPUT ===== */
+.form-group input {
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  background: #f9fafb;
+
+  border: 1px solid #e2e8f0;
+
+  color: #0f172a;
+  font-size: 14px;
+
+  transition: all 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #94a3b8;
+}
+
+.form-group input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #4f46e5;
+
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+}
+
+/* ===== FILE INPUT (UPGRADED) ===== */
+input[type="file"] {
+  padding: 12px;
+  background: #f1f5f9;
+
+  border-radius: 10px;
+  border: 1px dashed #cbd5f5;
+
+  cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+  background: #4f46e5;
+  color: white;
+
+  border: none;
+  padding: 6px 12px;
+
+  border-radius: 6px;
+  margin-right: 10px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #4338ca;
+}
+
+/* ===== BUTTON ===== */
+.analyze-btn {
+  padding: 16px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+
+  border: none;
+
+  color: white;
+
+  font-weight: 600;
+  font-size: 15px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.analyze-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(79,70,229,0.3);
+}
+
+.analyze-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== ERROR ===== */
+.error-text {
+  color: #ef4444;
+  font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .resume-card {
+    padding: 32px;
+  }
+
+  .resume-title {
+    font-size: 26px;
+  }
+}
